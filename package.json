@@ -1,0 +1,19 @@
+{
+  "name": "google-bot",
+  "version": "1.0.0",
+  "description": "Google Maps internal batchexecute RPC collector & BotGuard VM token minter (Node/jsdom + Python curl_cffi).",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "gbot": "bin/gbot.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "gbot": "node bin/gbot.mjs",
+    "doctor": "node bin/gbot.mjs doctor",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "bgutils-js": "^4.0.3",
+    "jsdom": "^29.1.1",
+    "playwright-core": "^1.65.1"
+  }
+}

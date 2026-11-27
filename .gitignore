@@ -1,0 +1,10 @@
+# secrets + session state: cookies, request templates, the signed-in Chrome profile
+.env
+data/
+chrome-profile/
+*.har
+.venv/
+node_modules/
+.DS_Store
+__pycache__/
+*.log
